@@ -8,11 +8,11 @@
 Website multi-page untuk toko kain ar-rida yang menyajikan informasi profil, katalog/layanan/menu dalam bentuk tabel, galeri, serta form [pemesanan/reservasi/pendaftaran]. Dibangun menggunakan HTML5 semantik dan CSS3 murni tanpa JavaScript.
 
 ## Client brief
-- Nama klien : [Nama ibu atau nama toko kainnya]
+- Nama klien : Toko kain ar-rida
 - Jenis usaha : Toko Kain / UMKM Tekstil & Perlengkapan Jahit
 - Kebutuhan : Informasi jenis kain, tabel harga/satuan, galeri tampilan kain, serta form pemesanan atau permintaan stok/ukuran
 - Target pengunjung : Penjahit, pelaku usaha konveksi/fashion rumahan, pembeli eceran, dan pelanggan sekitar
-- Izin publikasi : [ya / tidak — pastikan tanyakan ke ibu apakah nama toko, foto kain, dan kontak boleh ditampilkan]
+- Izin publikasi : ya
 
 ## Desain
 - Palet warna : White (#FFFFFF) sebagai latar utama yang bersih, Sky Blue (#0EA5E9 / #E0F2FE) sebagai warna utama dan permukaan pendukung, serta aksen Hot Pink (#EC4899) untuk tombol CTA dan penekanan penting dengan kontras teks yang terjaga.
