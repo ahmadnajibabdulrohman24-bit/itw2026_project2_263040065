@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak | Toko Kain Ar-Rida</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="menu.html">Katalog</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="kontak.html" class="active">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Pesan Kain</h1>
+      <form action="#" method="get" autocomplete="on">
+        <label for="nama">Nama</label>
+        <input type="text" id="nama" name="nama" autocomplete="name" required />
+
+        <label for="wa">Nomor WhatsApp</label>
+        <input type="tel" id="wa" name="wa" autocomplete="tel" required />
+
+        <label for="kain">Jenis Kain</label>
+        <select id="kain" name="kain" required>
+          <option value="">Pilih Kain</option>
+          <option value="sabrina">Kain Sabrina</option>
+          <option value="twiss">Kain Twiss</option>
+          <option value="wolpis">Kain Wolpis</option>
+          <option value="toyobo">Kain Toyobo Deluxe</option>
+          <option value="madinah">Kain Madinah</option>
+          <option value="Satin Silk">Kain Sateen Silk</option>
+          <option value="Baby Doll">Kain Baby Doll</option>
+          <option value="Katun prisima">Kain Katun Prisma</option>
+          <option value="Batik Besway">Kain Batik Besway</option>
+          <option value="Batik BKMM silk">Kain Batik BKMM silk</option>
+          <option value="Batik FKDT">Kain Batik FKDT</option>
+          <option value="Semi woll">Kain Semi Woll</option>
+          <option value="Jett Black Twiss">Kain Jett Black Twiss</option>
+          <option value="Jett Black Kiara">Kain Jett Black Kiara</option>
+          <option value="Jett Black Wolpis">Kain Jett Black Wolpis</option>
+          <option value="Garden Crus">Kain Garden Crus</option>
+        </select>
+
+        <label for="jumlah">Jumlah (Meter)</label>
+        <input type="number" id="jumlah" name="jumlah" min="1" required />
+
+        <fieldset>
+          <legend>Jenis Pembelian</legend>
+          <input type="radio" id="ecer" name="jenis" value="ecer" required />
+          <label for="ecer"> Eceran </label>
+          <input
+            type="radio"
+            id="grosir"
+            name="jenis"
+            value="grosir"
+            required
+          />
+          <label for="grosir"> Grosir </label>
+        </fieldset>
+
+        <label for="catatan">Alamat dan Catatan</label>
+        <textarea id="catatan" name="catatan" rows="4" required></textarea>
+
+        <button type="submit" class="btn btn--primary">Kirim</button>
+      </form>
+    </main>
+    <footer>
+      <p>Cigondewah Rahayu, Cigondewah Kidul, Bandung Kulon</p>
+      <p>&copy; 2027 Toko Kain Ar-Rida. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
